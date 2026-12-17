@@ -66,7 +66,7 @@
         pw_2609: pw_2609 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(S) &kp E &kp P &kp N0 &kp N9 &kp N0 &kp N1 &kp AT &kp AT>;
+            bindings = <&kp LS(D) &kp E &kp C &kp NUMBER_1 &kp NUMBER_2 &kp N0 &kp N1 &kp AT &kp AT>;
             label = "PW_2609";
         };
     };
